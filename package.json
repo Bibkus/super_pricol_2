@@ -1,0 +1,26 @@
+{
+  "name": "super_pricol_2",
+  "version": "1.0.0",
+  "description": "это кароч просто взрыв мозга как круто будет ну пока нет но когда будет то прикольно",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Bibkus/super_pricol_2.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/Bibkus/super_pricol_2/issues"
+  },
+  "homepage": "https://github.com/Bibkus/super_pricol_2#readme",
+  "dependencies": {
+    "canvas": "^3.1.2",
+    "express": "^5.1.0",
+    "multer": "^2.0.2",
+    "stackblur-canvas": "^2.7.0"
+  }
+}
